@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "version": "1.3.0",
+  "jarName": "atm10aichat-1.3.0.jar",
+  "downloadUrl": "https://github.com/Dodothereal/ATM10-AI-Chat-Releases/releases/download/v1.3.0/atm10aichat-1.3.0.jar",
+  "sha256": "5d1090ab6204e279b0045feb6b9c63b81436f101079bdb898bd6a1602671e8b8",
+  "sizeBytes": 621600,
+  "minecraftVersion": "1.21.1",
+  "notes": "Inline chat images, close-to-fullscreen viewer with Exit button, ! player-only prefix, and startup background auto-updater."
+}
